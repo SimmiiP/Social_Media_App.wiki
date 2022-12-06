@@ -1,10 +1,10 @@
-Add Users
+# Add Users
 The add user function in the Main.kt reads the information into the new user object that the user wants to add. The add user function in the API then adds a new user.
 
-Add Posts
+# Add Posts
 The user is prompted to pick a user account via id number to add posts to. The add posts function in the Main.kt reads the information into the new post object that the user wants to add. The add notes function in the User model then adds the new post to a mutable set of posts.
 
-Add Utilities
+# Add Utilities
 isValidPhotoName
 The main.kt Add Posts function uses "readValidPhotoName" for the photo-name variable. Users are given a range of options for the photo-name [Travel","Event", "Work","School","Party","Adventure] if they enter an option outside this range the console returns "Please Pick from the list".
 
